@@ -1,0 +1,12 @@
+{
+  "name": "hehao",
+  "version": "1.0.0",
+  "description": "情侣和好页面",
+  "main": "hehao.html",
+  "scripts": {
+    "start": "python -m http.server 3000"
+  },
+  "keywords": ["love", "reconciliation"],
+  "author": "",
+  "license": "MIT"
+}
